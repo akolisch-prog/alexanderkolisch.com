@@ -23,3 +23,13 @@ https://www.alexanderkolisch.de/*  https://alexanderkolisch.com/:splat  301!
 /wp-login.php  /  301
 /xmlrpc.php  /  301
 /wp-sitemap.xml  /  301
+
+# Markdown twins for AI agents (short aliases)
+/about.md        /about/index.md        200
+/impressum.md    /impressum/index.md    200
+/datenschutz.md  /datenschutz/index.md  200
+
+# Repo tooling, not part of the site
+/netlify/*            /  404!
+/tools/*              /  404!
+/download-images.sh   /  404!

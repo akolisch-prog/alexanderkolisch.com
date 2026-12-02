@@ -21,3 +21,31 @@
 
 /llms-full.txt
   Content-Type: text/plain; charset=utf-8
+
+/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+
+/about/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+
+/impressum/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+
+/datenschutz/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+
+/
+  Vary: Accept
+
+/about/*
+  Vary: Accept
+
+/impressum/*
+  Vary: Accept
+
+/datenschutz/*
+  Vary: Accept

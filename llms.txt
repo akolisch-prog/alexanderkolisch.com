@@ -60,3 +60,12 @@ German (native), English (fluent), Spanish (good)
 - [Full profile for LLMs](https://alexanderkolisch.com/llms-full.txt): Complete text of the site in one file, including all station details and Q&A (English and German)
 - [LinkedIn](https://www.linkedin.com/in/alexanderkolisch/): Professional profile
 - [advise by Webmatch](https://www.webmatch-advise.de): Current company (Co-Founder & Managing Partner)
+
+## Markdown versions
+
+Every page is available as Markdown for AI agents: send `Accept: text/markdown` to the page URL, or open the Markdown file directly.
+
+- [Home (Markdown)](https://alexanderkolisch.com/index.md)
+- [About (Markdown)](https://alexanderkolisch.com/about/index.md)
+- [Impressum (Markdown)](https://alexanderkolisch.com/impressum/index.md)
+- [Datenschutz (Markdown)](https://alexanderkolisch.com/datenschutz/index.md)
