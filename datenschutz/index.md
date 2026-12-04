@@ -2,7 +2,7 @@
 title: "Datenschutz — Alexander Kolisch"
 url: https://alexanderkolisch.com/datenschutz/
 language: de, en
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 > Markdown version of this page for AI agents. German first, English below. Site index: https://alexanderkolisch.com/llms.txt · Full profile: https://alexanderkolisch.com/llms-full.txt
@@ -41,7 +41,7 @@ Diese Website nutzt Cloudflare Web Analytics, einen datenschutzfreundlichen Anal
 
 ## 7. Cookies und lokale Speicherung
 
-Diese Website verwendet keine Cookies. Wenn Sie die Sprache aktiv auf Englisch umstellen, wird diese Auswahl im lokalen Speicher Ihres Browsers (localStorage) abgelegt, damit sie beim Wechsel zwischen den Seiten erhalten bleibt. Dabei werden keine personenbezogenen Daten gespeichert oder übertragen. Die Speicherung ist für die von Ihnen gewünschte Funktion erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG) und kann jederzeit über die Browsereinstellungen gelöscht werden.
+Diese Website verwendet keine Cookies. Wenn Sie die Sprache aktiv auf Englisch umstellen, wird diese Auswahl für die Dauer Ihres Besuchs im Sitzungsspeicher Ihres Browsers (sessionStorage) abgelegt, damit sie beim Wechsel zwischen den Seiten erhalten bleibt. Sie wird beim Schließen des Browserfensters automatisch gelöscht. Dabei werden keine personenbezogenen Daten gespeichert oder übertragen. Die Speicherung ist für die von Ihnen gewünschte Funktion erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG).
 
 ## 8. Rechte der betroffenen Personen
 
@@ -49,7 +49,7 @@ Nach der DSGVO stehen Ihnen folgende Rechte zu: Auskunft (Art. 15), Berichtigung
 
 ## 9. Aktualität dieser Datenschutzerklärung
 
-Stand: September 2026. Diese Datenschutzerklärung kann bei Bedarf angepasst werden, um gesetzlichen Anforderungen zu entsprechen oder Änderungen an der Website abzubilden.
+Stand: Dezember 2026. Diese Datenschutzerklärung kann bei Bedarf angepasst werden, um gesetzlichen Anforderungen zu entsprechen oder Änderungen an der Website abzubilden.
 
 ---
 
@@ -87,7 +87,7 @@ This website uses Cloudflare Web Analytics, a privacy-friendly analytics service
 
 ## 7. Cookies and local storage
 
-This website does not use cookies. If you actively switch the language to English, this choice is saved in your browser's local storage so that it is kept when moving between pages. No personal data is stored or transmitted. This storage is necessary for the function you requested (Section 25 (2) No. 2 TDDDG) and can be deleted at any time via your browser settings.
+This website does not use cookies. If you actively switch the language to English, this choice is saved in your browser's session storage for the duration of your visit so that it is kept when moving between pages. It is deleted automatically when you close the browser window. No personal data is stored or transmitted. This storage is necessary for the function you requested (Section 25 (2) No. 2 TDDDG).
 
 ## 8. Rights of data subjects
 
@@ -95,4 +95,4 @@ Under the GDPR, you have the following rights: access (Art. 15), rectification (
 
 ## 9. Currency of this privacy policy
 
-Last updated: September 2026. This privacy policy may be updated as necessary to comply with legal requirements or to reflect changes to the website.
+Last updated: December 2026. This privacy policy may be updated as necessary to comply with legal requirements or to reflect changes to the website.

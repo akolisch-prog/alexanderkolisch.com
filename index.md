@@ -2,7 +2,7 @@
 title: "Alexander Kolisch | All things digital. Almost."
 url: https://alexanderkolisch.com/
 language: de, en
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 > Markdown version of this page for AI agents. German first, English below. Site index: https://alexanderkolisch.com/llms.txt · Full profile: https://alexanderkolisch.com/llms-full.txt
@@ -31,7 +31,7 @@ Gründer und Managing Partner · 09/2026 — heute
 
 Form: Gründung, Joint Venture
 
-advise by Webmatch bringt digitale Themen in Unternehmen zur Wirkung: mit Sparring, Einordnung und dem Blick von außen, wie ein digitaler Beirat am Tisch der Geschäftsführung. Schwerpunkte sind E-Commerce, Marktplätze, Daten, KI und die Organisation dahinter, gemessen mit einer eigenen Methodik aus advise Score, Kompass und Radar. advise ist Teil der Webmatch GmbH und damit der Friends Digital Group. [webmatch-advise.de](https://www.webmatch-advise.de)
+advise by Webmatch bringt digitale Themen in Unternehmen zur Wirkung, im Großen wie im Kleinen: von der digitalen Strategie als Ganzes mit Zielbild, Geschäftsmodell, Organisation und Roadmap bis zu einzelnen Themen wie E-Commerce, Marktplätze, CRM, Daten und KI. Der Einstieg ist dort, wo es gerade drängt. advise begleitet wie ein digitaler Beirat am Tisch der Geschäftsführung, mit Sparring, Einordnung und dem Blick von außen. Oder advise übernimmt die Umsetzung selbst: befristet, klar definiert und mit klarem Ergebnis, etwa als Projekt oder Interim-Mandat. advise ist Teil der Webmatch GmbH und damit der Friends Digital Group. [webmatch-advise.de](https://www.webmatch-advise.de)
 
 ### Polo Motorrad & Sportswear GmbH
 
@@ -193,7 +193,7 @@ Co-Founder & Managing Partner · 09/2026 — present
 
 Type: Founding, Joint Venture
 
-advise by Webmatch helps companies make digital initiatives deliver results: with sparring, context and an outside view, like a digital advisory board at the management table. Focus areas are e-commerce, marketplaces, data, AI and the organization behind them, measured with its own methodology of advise Score, Kompass and Radar. advise is part of Webmatch GmbH and thus of the Friends Digital Group. [webmatch-advise.de](https://www.webmatch-advise.de)
+advise by Webmatch helps companies make digital initiatives deliver results, at every scale: from the digital strategy as a whole, with target vision, business model, organization and roadmap, to individual topics such as e-commerce, marketplaces, CRM, data and AI. The starting point is wherever the need is most pressing. advise supports like a digital advisory board at the management table, with sparring, context and an outside view. Or advise takes on implementation itself: time-limited, clearly defined and with a clear result, for example as a project or interim mandate. advise is part of Webmatch GmbH and thus of the Friends Digital Group. [webmatch-advise.de](https://www.webmatch-advise.de)
 
 ### Polo Motorrad & Sportswear GmbH
 

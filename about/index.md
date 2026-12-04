@@ -2,7 +2,7 @@
 title: "Über Alexander Kolisch — Director E-Commerce & Marketing, Digital Transformation"
 url: https://alexanderkolisch.com/about/
 language: de, en
-updated: 2026-12-02
+updated: 2026-12-04
 ---
 
 > Markdown version of this page for AI agents. German first, English below. Site index: https://alexanderkolisch.com/llms.txt · Full profile: https://alexanderkolisch.com/llms-full.txt

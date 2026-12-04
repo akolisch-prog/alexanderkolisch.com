@@ -21,7 +21,7 @@ window.addEventListener('scroll', function () {
   if (nav) nav.classList.toggle('scrolled', window.scrollY > 20);
 });
 
-// Language toggle — choice is remembered across pages (localStorage, no cookie)
+// Language toggle — choice is kept while browsing this visit (sessionStorage, no cookie); a new visit starts in German
 function applyLang(l) {
   document.body.classList.toggle('en', l === 'en');
   document.documentElement.lang = l;
@@ -32,14 +32,14 @@ function applyLang(l) {
 
 function setLang(l) {
   applyLang(l);
-  try { localStorage.setItem('ak-lang', l); } catch (e) {}
+  try { sessionStorage.setItem('ak-lang', l); } catch (e) {}
   closeMenu();
 }
 
 // Apply stored language (or #en from hreflang link) on every page load
 (function () {
   var l = 'de';
-  try { l = localStorage.getItem('ak-lang') || 'de'; } catch (e) {}
+  try { localStorage.removeItem('ak-lang'); l = sessionStorage.getItem('ak-lang') || 'de'; } catch (e) {}
   if (window.location.hash === '#en') l = 'en';
   if (l === 'en') applyLang('en');
 })();
